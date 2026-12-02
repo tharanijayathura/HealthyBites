@@ -123,7 +123,7 @@ npm test --prefix server
 
 ## 📞 Temporary Business Contact Info
 - **Business Name**: Healy Bite
-- **Email**: `vmsadtharani@gmail.com`
-- **Phone**: `0712599785`
-- **WhatsApp**: `+94 71 259 9785`
+- **Email**: `healthyxxxbites@gmail.com`
+- **Phone**: `0716692002`
+- **WhatsApp**: `+94 71 669 2002`
 - **Central Kitchen Hub**: Colombo 03, Sri Lanka

@@ -5,9 +5,9 @@ import { get } from '../api/client';
 export default function ContactPage() {
   const [settings, setSettings] = useState({
     businessName: 'Healy Bite',
-    email: 'vmsadtharani@gmail.com',
-    phone: '0712599785',
-    whatsappNumber: '94712599785',
+    email: 'healthyxxxbites@gmail.com',
+    phone: '0716692002',
+    whatsappNumber: '94716692002',
     pickupLocation: 'Healy Bite Hub, Colombo 03, Sri Lanka',
     cutoffTime: '11:00 PM',
     orderThrough: 'Wholesome, delicious meals made to nourish your body and power your day.',

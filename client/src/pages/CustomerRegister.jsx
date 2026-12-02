@@ -187,7 +187,7 @@ export default function CustomerRegister() {
                 <input
                   type="tel"
                   className="form-control"
-                  placeholder="0712599785"
+                  placeholder="0716692002"
                   value={form.whatsappNumber}
                   onChange={(e) => setForm({ ...form, whatsappNumber: e.target.value })}
                 />

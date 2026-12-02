@@ -1229,7 +1229,7 @@ export default function AdminDashboard() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="form-group mb-0">
-                <label>Receiving WhatsApp Number (e.g. 94712599785) *</label>
+                <label>Receiving WhatsApp Number (e.g. 94716692002) *</label>
                 <input
                   type="text"
                   className="form-control"

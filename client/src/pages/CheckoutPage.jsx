@@ -320,7 +320,7 @@ export default function CheckoutPage() {
               <input
                 type="tel"
                 className="form-control"
-                placeholder="0712599785"
+                placeholder="0716692002"
                 value={customer.whatsappNumber}
                 onChange={(e) => setCustomer({ ...customer, whatsappNumber: e.target.value })}
                 required={!sameAsPhone}

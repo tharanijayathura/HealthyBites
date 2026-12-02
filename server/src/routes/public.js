@@ -44,9 +44,9 @@ router.get('/settings', asyncRoute(async (_req, res) => {
   res.json({
     businessName: settings?.businessName || 'Healy Bite',
     tagline: settings?.tagline || 'Fuel Your Fitness. Nourish Your Body.',
-    email: settings?.email || 'vmsadtharani@gmail.com',
-    phone: settings?.phone || '0712599785',
-    whatsappNumber: settings?.whatsappNumber || '94712599785',
+    email: settings?.email || 'healthyxxxbites@gmail.com',
+    phone: settings?.phone || '0716692002',
+    whatsappNumber: settings?.whatsappNumber || '94716692002',
     deliveryFee: settings?.deliveryFee ?? 0,
     deliveryEnabled: settings?.deliveryEnabled ?? true,
     pickupEnabled: settings?.pickupEnabled ?? true,
@@ -137,7 +137,7 @@ router.post('/orders', checkoutLimiter, asyncRoute(async (req, res) => {
     });
   }
 
-  const targetWhatsApp = settings?.whatsappNumber || '94712599785';
+  const targetWhatsApp = settings?.whatsappNumber || '94716692002';
   if (!/^\d{10,15}$/.test(targetWhatsApp)) {
     return res.status(503).json({ message: 'Business WhatsApp has not been properly configured.' });
   }

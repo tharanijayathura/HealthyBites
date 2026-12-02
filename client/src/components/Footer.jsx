@@ -17,6 +17,9 @@ import { get } from '../api/client';
 export default function Footer() {
   const [settings, setSettings] = useState({
     cutoffTime: '11:00 PM',
+    email: 'healthyxxxbites@gmail.com',
+    phone: '0716692002',
+    whatsappNumber: '94716692002',
     orderThrough: 'Wholesome, delicious meals made to nourish your body and power your day.',
     deliveryAreas: 'Moratuwa, Rawathawatta, Katubedda, Angulana, Rathmalana, Suwarapola, Piliyandala',
     paymentMethod: 'COD only'
@@ -30,7 +33,7 @@ export default function Footer() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const whatsappUrl = 'https://wa.me/94712599785?text=Hello%20Healthy%20Bites!%20I%20would%20like%20to%20order%20your%20meals.';
+  const whatsappUrl = `https://wa.me/${settings.whatsappNumber}?text=Hello%20Healthy%20Bites!%20I%20would%20like%20to%20order%20your%20meals.`;
 
   return (
     <footer className="hb-footer">
@@ -120,11 +123,11 @@ export default function Footer() {
 
           <div className="hb-footer__column hb-footer__contact">
             <h3>Get in Touch</h3>
-            <a href="tel:+94712599785"><Phone size={17} aria-hidden="true" /> 071 259 9785</a>
-            <a href="https://wa.me/94712599785" target="_blank" rel="noopener noreferrer">
+            <a href={`tel:+94${settings.phone.replace(/^0/, '')}`}><Phone size={17} aria-hidden="true" /> {settings.phone.replace(/(\d{3})(\d{3})(\d{4})/, '$1 $2 $3')}</a>
+            <a href={`https://wa.me/${settings.whatsappNumber}`} target="_blank" rel="noopener noreferrer">
               <MessageCircle size={17} aria-hidden="true" /> WhatsApp Orders
             </a>
-            <a href="mailto:vmsadtharani@gmail.com"><Mail size={17} aria-hidden="true" /> vmsadtharani@gmail.com</a>
+            <a href={`mailto:${settings.email}`}><Mail size={17} aria-hidden="true" /> {settings.email}</a>
             <span className="hb-footer__location"><MapPin size={17} aria-hidden="true" /> Sri Lanka</span>
           </div>
         </div>
